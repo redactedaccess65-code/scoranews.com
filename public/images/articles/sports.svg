@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#450A0A"/>
+      <stop offset="55%" stop-color="#991B1B"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <circle cx="710" cy="300" r="175" stroke="#FCA5A5" stroke-opacity="0.3" stroke-width="3"/>
+  <circle cx="710" cy="300" r="95" stroke="#FCA5A5" stroke-opacity="0.4" stroke-width="2" stroke-dasharray="10 8"/>
+  <path d="M510 420 L660 220 L740 310 L880 150" stroke="#FBBF24" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <rect x="72" y="540" width="160" height="4" fill="#EF4444"/>
+  <text x="72" y="592" fill="#F8FAFC" font-family="Georgia, serif" font-size="38" font-weight="700" letter-spacing="1">SPORTS &amp; ARENA</text>
+  <text x="72" y="632" fill="#FECACA" font-family="system-ui, sans-serif" font-size="20" letter-spacing="4">SCORANEWS.COM • SPORTS DESK</text>
+</svg>

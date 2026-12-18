@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#082F49"/>
+      <stop offset="55%" stop-color="#0E7490"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <g stroke="#67E8F9" stroke-opacity="0.35" stroke-width="2.5">
+    <ellipse cx="690" cy="310" rx="220" ry="75" transform="rotate(28 690 310)"/>
+    <ellipse cx="690" cy="310" rx="220" ry="75" transform="rotate(-28 690 310)"/>
+    <ellipse cx="690" cy="310" rx="220" ry="75" transform="rotate(90 690 310)"/>
+  </g>
+  <circle cx="690" cy="310" r="24" fill="#22D3EE"/>
+  <rect x="72" y="540" width="160" height="4" fill="#06B6D4"/>
+  <text x="72" y="592" fill="#F8FAFC" font-family="Georgia, serif" font-size="38" font-weight="700" letter-spacing="1">SCIENCE &amp; CLIMATE</text>
+  <text x="72" y="632" fill="#A5F3FC" font-family="system-ui, sans-serif" font-size="20" letter-spacing="4">SCORANEWS.COM • SCIENCE DESK</text>
+</svg>

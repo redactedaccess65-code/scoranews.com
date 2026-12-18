@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1F2937"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <rect x="72" y="540" width="160" height="4" fill="#DC2626"/>
+  <text x="72" y="592" fill="#F8FAFC" font-family="Georgia, serif" font-size="42" font-weight="700" letter-spacing="1">SCORANEWS</text>
+  <text x="72" y="632" fill="#9CA3AF" font-family="system-ui, sans-serif" font-size="20" letter-spacing="4">SCORANEWS.COM • INDEPENDENT JOURNALISM</text>
+</svg>

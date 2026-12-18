@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B0764"/>
+      <stop offset="55%" stop-color="#7E22CE"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <circle cx="670" cy="290" r="170" fill="#F59E0B" fill-opacity="0.22"/>
+  <circle cx="760" cy="330" r="130" fill="#EC4899" fill-opacity="0.24"/>
+  <rect x="520" y="180" width="320" height="240" rx="20" stroke="#FDE68A" stroke-opacity="0.5" stroke-width="2"/>
+  <rect x="72" y="540" width="160" height="4" fill="#F59E0B"/>
+  <text x="72" y="592" fill="#F8FAFC" font-family="Georgia, serif" font-size="38" font-weight="700" letter-spacing="1">CULTURE &amp; IDEAS</text>
+  <text x="72" y="632" fill="#FDE68A" font-family="system-ui, sans-serif" font-size="20" letter-spacing="4">SCORANEWS.COM • CULTURE DESK</text>
+</svg>
