@@ -64,17 +64,13 @@
                     <span class="hidden sm:inline tracking-wide uppercase text-[11px]">scoranews.com — Global Edition</span>
                 </div>
                 <div class="flex items-center gap-3">
-                    <a href="{{ route('news.feed') }}" class="hover:text-stone-900 dark:hover:text-white transition" title="RSS Feed">RSS</a>
-                    <span class="text-stone-300 dark:text-stone-700">|</span>
-                    @auth
-                        <a href="{{ route('admin.dashboard') }}" class="font-semibold text-red-700 dark:text-red-400 hover:underline">
-                            Newsroom ({{ auth()->user()->name }})
-                        </a>
-                    @else
-                        <a href="{{ route('login') }}" class="hover:text-stone-900 dark:hover:text-white transition font-medium">
-                            Staff Sign In
-                        </a>
-                    @endauth
+                                   <a href="{{ route('news.feed') }}" class="hover:text-stone-900 dark:hover:text-white transition" title="RSS Feed">RSS</a>
+                 @auth
+                     <span class="text-stone-300 dark:text-stone-700">|</span>
+                     <a href="{{ route('admin.dashboard') }}" class="font-semibold text-red-700 dark:text-red-400 hover:underline">
+                         Newsroom ({{ auth()->user()->name }})
+                     </a>
+                 @endauth
                     <button id="theme-toggle" type="button" aria-label="Toggle dark mode"
                         class="p-1.5 rounded-md border border-stone-200 dark:border-stone-700 hover:bg-stone-100 dark:hover:bg-stone-800 transition cursor-pointer">
                         <svg class="w-3.5 h-3.5 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
