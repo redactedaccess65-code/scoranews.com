@@ -11,6 +11,12 @@
             <p class="text-sm text-stone-500">Sign in to publish and manage stories on scoranews.com</p>
         </div>
 
+        @if (session('status'))
+            <div class="px-4 py-3 text-sm rounded-xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 text-emerald-700 dark:text-emerald-300">
+                {{ session('status') }}
+            </div>
+        @endif
+
         <form action="{{ route('login.attempt') }}" method="POST" class="space-y-4">
             @csrf
             <div>
@@ -24,10 +30,15 @@
                 <input id="password" type="password" name="password" required
                     class="w-full px-3.5 py-2.5 text-sm rounded-xl border border-stone-300 dark:border-stone-700 bg-stone-50 dark:bg-stone-800 focus:outline-none focus:border-red-600">
             </div>
-            <label class="flex items-center gap-2 text-sm text-stone-600 dark:text-stone-400">
-                <input type="checkbox" name="remember" class="rounded border-stone-300 text-red-600 focus:ring-red-600">
-                Keep me signed in
-            </label>
+            <div class="flex items-center justify-between gap-2 text-sm">
+                <label class="flex items-center gap-2 text-stone-600 dark:text-stone-400">
+                    <input type="checkbox" name="remember" class="rounded border-stone-300 text-red-600 focus:ring-red-600">
+                    Keep me signed in
+                </label>
+                <a href="{{ route('password.request') }}" class="font-medium text-red-600 hover:text-red-500 transition">
+                    Forgot password?
+                </a>
+            </div>
             <button type="submit"
                 class="w-full py-2.5 text-sm font-semibold rounded-xl bg-red-600 hover:bg-red-500 text-white transition cursor-pointer">
                 Sign In to Newsroom
