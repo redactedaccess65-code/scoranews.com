@@ -13,7 +13,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <script type="application/ld+json">
         {!! json_encode([
-            '@context' => 'https://schema.org',
+              chr(64) . 'context' => 'https://schema.org',
             '@type' => 'NewsArticle',
             'headline' => $article->title,
             'description' => $article->excerpt,
